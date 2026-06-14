@@ -6,7 +6,7 @@ import threading
 import time
 from config import DATABASE
 import os, sqlite3
-bot = TeleBot("8099111442:AAHtXV6uxzmus4RCQlHYoMO0VCoKe_EgTGQ")
+bot = TeleBot(token)
 manager = DatabaseManager(DATABASE)
 
 def gen_markup(id):
